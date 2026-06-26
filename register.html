@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="registration-page">
+  <main class="registration-card" aria-labelledby="registration-title">
+    <header class="register-header">
+      <div class="register-actions">
+        <a class="btn btn-secondary" href="home.html">Back Home</a>
+        <a class="btn btn-primary" href="login.html">Logout</a>
+      </div>
+      <h1 id="registration-title">Student Registration &mdash; Create Account</h1>
+    </header>
+
+    <form class="registration-form" action="home.html" method="get">
+      <div class="form-group">
+        <label for="full-name">Full Name</label>
+        <input type="text" id="full-name" name="full-name" placeholder="Enter full name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="student-id">Student ID</label>
+        <input type="text" id="student-id" name="student-id" placeholder="Enter student ID" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="student@example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="faculty">Faculty</label>
+        <select id="faculty" name="faculty" required>
+          <option value="">Select faculty</option>
+          <option value="science">Science</option>
+          <option value="business">Business</option>
+          <option value="arts">Arts</option>
+          <option value="education">Education</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="new-password">Password</label>
+        <input type="password" id="new-password" name="new-password" placeholder="Create a password" required>
+      </div>
+
+      <div class="form-group">
+        <label for="confirm-password">Confirm Password</label>
+        <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm password" required>
+      </div>
+
+      <div class="full-width terms-row">
+        <label class="check-label" for="terms">
+          <input type="checkbox" id="terms" name="terms" required>
+          I agree to Terms &amp; Conditions.
+        </label>
+      </div>
+
+      <div class="form-actions full-width">
+        <a class="btn btn-secondary" href="home.html">Back Home</a>
+        <button class="btn btn-primary" type="submit">Register</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
